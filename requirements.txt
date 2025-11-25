@@ -1,0 +1,13 @@
+# Server
+fastapi
+uvicorn[standard]
+
+# Analysis
+opencv-python-headless  # Use headless for server deployment to avoid display issues
+mediapipe
+numpy
+scikit-learn  # For simple angle calculation utility (optional, can be pure numpy)
+pydantic
+
+# Testing
+pytest
